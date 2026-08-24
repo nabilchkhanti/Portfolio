@@ -131,7 +131,7 @@ function updateEmailText() {
   if (window.innerWidth <= 1024) {
     emailText.textContent = "Gmail"; // Show 'Gmail' on smaller screens
   } else {
-    emailText.textContent = "Khalidhilali2004@gmail.com"; // Full email on larger screens
+    emailText.textContent = "nabilchkhanti@gmail.com"; // Full email on larger screens
   }
 }
 
